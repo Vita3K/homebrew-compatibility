@@ -3,7 +3,7 @@
 
 ---
 
-The [Homebrew Compatibility web page](https://vita3k.org/compatibility-homebrew.html) fetches data from this repo.
+<!--The [Homebrew Compatibility web page](https://vita3k.org/compatibility-homebrew.html) fetches data from this repo.-->
 
 If you want to be a tester and help test games, ask us for write access on our Discord server.
 
